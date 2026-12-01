@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Based%20in-Curitiba%2C%20BR-009c3b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Curitiba, Brazil" />
   <a href="https://github.com/estevaojneto?tab=followers"><img src="https://img.shields.io/github/followers/estevaojneto?style=for-the-badge&logo=github&color=24292e" alt="GitHub followers" /></a>
 </p>
----
+
  
 ## 👋 Hey, visitor!
  
@@ -77,7 +77,7 @@ Live sites I've helped build and maintain in professional settings.
     </td>
   </tr>
 </table>
----
+
  
 ## 🚀 Featured Projects
  
@@ -133,7 +133,7 @@ Live sites I've helped build and maintain in professional settings.
 | [DuplicateFileCheck](https://github.com/estevaojneto/DuplicateFileCheck) *(2018)* | An interactive script that finds duplicate files in a folder, shipped with a standalone Windows build. | Python |
  
 </details>
----
+
  
 ## 🛠️ Tech Stack
  
@@ -157,7 +157,7 @@ Live sites I've helped build and maintain in professional settings.
   <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
   <img src="https://img.shields.io/badge/Prompt%20Engineering-10A37F?style=flat-square&logo=openai&logoColor=white" alt="Prompt Engineering" />
 </p>
----
+
  
 ## 📊 GitHub Stats
  
@@ -165,7 +165,7 @@ Live sites I've helped build and maintain in professional settings.
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=estevaojneto&show_icons=true&hide_border=true&theme=transparent&title_color=777BB4&icon_color=21759B&text_color=8b949e" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=estevaojneto&layout=compact&hide_border=true&theme=transparent&title_color=777BB4&text_color=8b949e" alt="Top languages" />
 </p>
----
+
  
 <p align="center">
   <i>Thanks for stopping by! If something here is useful to you, a ⭐ is always appreciated.</i>
