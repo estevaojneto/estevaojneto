@@ -52,7 +52,7 @@ Live sites I've helped build and maintain in professional settings.
       <img src="https://img.shields.io/badge/WordPress%20Theme-21759B?style=flat-square&logo=wordpress&logoColor=white" />
       <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
       <img src="https://img.shields.io/badge/Performance-2ea44f?style=flat-square" />
-      <p>A site theme built by the first international agency I worked for. The theme powers <b>a few dozen websites</b>, and I contributed some nice <b>performance improvements</b> to it.</p>
+      <p>A site theme built by the first international agency I worked for. The theme powers <b>several dozens of websites</b>. Notably, I contributed some nice <b>performance improvements</b> to it.</p>
     </td>
     <td width="50%" valign="top">
       <h3>📖 <a href="https://tikvah.org">tikvah.org</a></h3>
