@@ -94,7 +94,13 @@ Live sites I've helped build and maintain in professional settings.
       <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
       <p>Rebuilt from scratch using custom <b>Gutenberg blocks</b>. <i>Note: the site originally ran on WordPress and has since moved to a different stack.</i></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3>🧪 <a href="https://flavorexp.com">flavorexp.com</a></h3>
+      <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" />
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+      <img src="https://img.shields.io/badge/Team%20Build-555?style=flat-square" />
+      <p>Website for an agency, built together with a team. Another example of collaborative, ground-up web work.</p>
+    </td>
   </tr>
 </table>
 ---
