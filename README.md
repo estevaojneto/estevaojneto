@@ -8,7 +8,6 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://0395.ch"><img src="https://img.shields.io/badge/Blog-0395.ch-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Blog" /></a>
   <img src="https://img.shields.io/badge/Remote-Available-2ea44f?style=for-the-badge&logo=homeadvisor&logoColor=white" alt="Remote" />
   <img src="https://img.shields.io/badge/Based%20in-Curitiba%2C%20BR-009c3b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Curitiba, Brazil" />
   <a href="https://github.com/estevaojneto?tab=followers"><img src="https://img.shields.io/github/followers/estevaojneto?style=for-the-badge&logo=github&color=24292e" alt="GitHub followers" /></a>
@@ -23,32 +22,7 @@ Recruiter, developer, or just curious — make yourself at home. 🏠
  
 - 🧱 **Currently building:** [BlogDynamic](https://github.com/estevaojneto/blogdynamic), the hand-made theme behind my blog
 - 🤖 **Currently exploring:** LLM-based data cleaning and prompt-injection resistance
-- ✍️ **Writing about:** tech, hiring, the industry, and inclusion at [0395.ch](https://0395.ch)
 - 💬 **Ask me about:** WordPress internals, PHP design patterns, REST APIs, remote work
----
- 
-## 🛠️ Tech Stack
- 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,wordpress,html,css,js,python,mysql&perline=7" alt="PHP, WordPress, HTML, CSS, JavaScript, Python, MySQL" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&perline=4" alt="Git, GitHub, Linux, VS Code" />
-  </a>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white" alt="Composer" />
-  <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" />
-  <img src="https://img.shields.io/badge/Guzzle-4B5563?style=flat-square&logo=php&logoColor=white" alt="Guzzle" />
-  <img src="https://img.shields.io/badge/WP%20REST%20API-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress REST API" />
-  <img src="https://img.shields.io/badge/AJAX-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="AJAX" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-10A37F?style=flat-square&logo=openai&logoColor=white" alt="Prompt Engineering" />
-</p>
 ---
  
 ## 🏆 Notable Work
@@ -159,6 +133,30 @@ Live sites I've helped build and maintain in professional settings.
 | [DuplicateFileCheck](https://github.com/estevaojneto/DuplicateFileCheck) *(2018)* | An interactive script that finds duplicate files in a folder, shipped with a standalone Windows build. | Python |
  
 </details>
+---
+ 
+## 🛠️ Tech Stack
+ 
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,wordpress,html,css,js,python,mysql&perline=7" alt="PHP, WordPress, HTML, CSS, JavaScript, Python, MySQL" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&perline=4" alt="Git, GitHub, Linux, VS Code" />
+  </a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white" alt="Composer" />
+  <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" />
+  <img src="https://img.shields.io/badge/Guzzle-4B5563?style=flat-square&logo=php&logoColor=white" alt="Guzzle" />
+  <img src="https://img.shields.io/badge/WP%20REST%20API-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress REST API" />
+  <img src="https://img.shields.io/badge/AJAX-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="AJAX" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-10A37F?style=flat-square&logo=openai&logoColor=white" alt="Prompt Engineering" />
+</p>
 ---
  
 ## 📊 GitHub Stats
